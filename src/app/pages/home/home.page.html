@@ -1,0 +1,141 @@
+<ion-menu contentId="main-content">
+  <!-- Menu Samping -->
+  <ion-header>
+    <ion-toolbar color="primary">
+      <ion-title>Menu Content</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-content class="ion-padding">
+    <ion-list>
+      <!-- Menu Profil -->
+      <ion-item button href="/profil">
+        <ion-icon slot="start" name="person-circle"></ion-icon>
+        <ion-label>Profil</ion-label>
+      </ion-item>
+
+      <!-- Menu Button -->
+      <ion-item button href="/button">
+        <ion-icon slot="start" name="construct"></ion-icon>
+        <ion-label>Button</ion-label>
+      </ion-item>
+
+      <!-- Menu Forms -->
+      <ion-item button href="/halamanform">
+        <ion-icon slot="start" name="clipboard"></ion-icon>
+        <ion-label>Forms</ion-label>
+      </ion-item>
+    </ion-list>
+  </ion-content>
+</ion-menu>
+
+<div class="ion-page" id="main-content">
+  <!-- Header dengan Menu Button -->
+  <ion-header [translucent]="true">
+    <ion-toolbar color="primary">
+      <!-- Menu Button untuk membuka menu samping -->
+      <ion-buttons slot="start">
+        <ion-menu-button></ion-menu-button>
+      </ion-buttons>
+      <ion-title>Halaman Home</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <ion-content [fullscreen]="true">
+    <!-- Header yang ikut mengerut saat scroll -->
+    <ion-header collapse="condense">
+      <ion-toolbar color="primary">
+        <ion-title size="large">Halaman Home</ion-title>
+      </ion-toolbar>
+    </ion-header>
+
+    <!-- Area konten -->
+    <div class="ion-padding" style="background-image: url('https://your-image-link.jpg'); background-size: cover; background-position: center;">
+      <div class="content-overlay">
+        <h1 class="home-title">Selamat Datang di Halaman Home</h1>
+        <p class="home-description">
+          Temukan dapur MBG yang ada di Kota Lubuk Linggau
+        </p>
+        <ion-button expand="block" shape="round" color="light" href="/some-link">Mulai Menjelajah</ion-button>
+      </div>
+    </div>
+  </ion-content>
+
+  <!-- Footer -->
+  <ion-footer>
+    <ion-toolbar color="dark">
+      <div class="footer-content">
+        <p>&copy; 2025 Halaman Home. Semua hak cipta dilindungi.</p>
+        <ion-buttons slot="end">
+          <ion-button href="https://www.instagram.com" target="_blank">
+            <ion-icon name="logo-instagram"></ion-icon>
+          </ion-button>
+          <ion-button href="https://www.facebook.com" target="_blank">
+            <ion-icon name="logo-facebook"></ion-icon>
+          </ion-button>
+          <ion-button href="https://twitter.com" target="_blank">
+            <ion-icon name="logo-twitter"></ion-icon>
+          </ion-button>
+        </ion-buttons> <!-- Make sure this is properly closed -->
+      </div>
+    </ion-toolbar>
+  </ion-footer>
+
+</div>
+
+<!-- Styling -->
+<style>
+  .home-title {
+    font-size: 2.5rem;
+    color: #fff;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    margin-bottom: 15px;
+  }
+
+  .home-description {
+    font-size: 1.2rem;
+    color: #fff;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+  }
+
+  .content-overlay {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+  }
+
+  ion-button {
+    --border-radius: 30px;
+    --box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  }
+
+  ion-footer {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+  }
+
+  .footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px;
+    color: #fff;
+  }
+
+  .footer-content p {
+    margin: 0;
+    font-size: 0.9rem;
+  }
+
+  ion-button {
+    --border-radius: 50%;
+    --box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+  }
+
+  ion-button ion-icon {
+    font-size: 1.5rem;
+  }
+</style>
